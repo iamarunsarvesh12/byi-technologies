@@ -94,7 +94,7 @@ export default function AboutSection() {
                 <span className="text-luminous-mint">Surface Study 01</span>
               </div>
 
-              <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl">
+              <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl bg-orbit-aubergine/20">
                 <video
                   src="/about-extruder-loop.webm"
                   autoPlay
@@ -102,7 +102,15 @@ export default function AboutSection() {
                   muted
                   playsInline
                   preload="auto"
-                  className="h-full w-full object-cover block"
+                  className="absolute inset-0 block h-full w-full object-cover"
+                  onError={(e) => {
+                    const target = e.target as HTMLVideoElement;
+                    console.error('Video error:', {
+                      code: target.error?.code,
+                      message: target.error?.message,
+                      src: target.currentSrc
+                    });
+                  }}
                 />
               </div>
 
