@@ -94,13 +94,13 @@ export default function AboutSection() {
                 <span className="text-luminous-mint">Surface Study 01</span>
               </div>
 
-              <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl bg-orbit-aubergine/20">
+              <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl bg-orbit-aubergine/20 flex items-center justify-center">
                 <video
                   autoPlay
                   loop
                   muted
                   playsInline
-                  preload="auto"
+                  preload="metadata"
                   className="absolute inset-0 block h-full w-full object-cover"
                   onError={(e) => {
                     const target = e.target as HTMLVideoElement;
@@ -109,12 +109,13 @@ export default function AboutSection() {
                       message: target.error?.message,
                       src: target.currentSrc
                     });
+                    // Hide the video element on error to show the background
+                    target.style.display = 'none';
                   }}
                 >
-                  {/* MP4 is preferred for broad compatibility */}
                   <source src="/about-extruder-loop.mp4" type="video/mp4" />
                   <source src="/about-extruder-loop.webm" type="video/webm" />
-                  Your browser does not support the video tag.
+                  <div className="text-xs text-porcelain/50">Video content unavailable</div>
                 </video>
               </div>
 
