@@ -96,7 +96,6 @@ export default function AboutSection() {
 
               <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl bg-orbit-aubergine/20">
                 <video
-                  src="/about-extruder-loop.webm"
                   autoPlay
                   loop
                   muted
@@ -111,7 +110,12 @@ export default function AboutSection() {
                       src: target.currentSrc
                     });
                   }}
-                />
+                >
+                  {/* MP4 is preferred for broad compatibility */}
+                  <source src="/about-extruder-loop.mp4" type="video/mp4" />
+                  <source src="/about-extruder-loop.webm" type="video/webm" />
+                  Your browser does not support the video tag.
+                </video>
               </div>
 
               <div className="relative mt-4 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
