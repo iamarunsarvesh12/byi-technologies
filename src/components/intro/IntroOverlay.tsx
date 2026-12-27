@@ -96,7 +96,7 @@ export default function IntroOverlay({ onComplete }: { onComplete: () => void })
             preload="auto"
             className="h-full w-full object-cover"
           >
-            <source src="/intro.mp4" type="video/mp4" />
+            <source src="/intro-video.mp4" type="video/mp4" />
             Your browser does not support the video tag.
           </video>
 

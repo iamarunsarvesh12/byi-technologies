@@ -96,13 +96,13 @@ export default function AboutSection() {
 
               <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl">
                 <video
-                  src="/belt-driven-extruder-5s-loop.webm"
+                  src="/about-extruder-loop.webm"
                   autoPlay
                   loop
                   muted
                   playsInline
                   preload="auto"
-                  className="h-full w-full object-cover"
+                  className="h-full w-full object-cover block"
                 />
               </div>
 

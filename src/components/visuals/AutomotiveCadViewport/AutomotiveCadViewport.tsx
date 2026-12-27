@@ -1,6 +1,16 @@
+import { useRef, useEffect } from 'react'
 import { motion } from 'framer-motion'
 
 export default function AutomotiveCadViewport() {
+  const videoRef = useRef<HTMLVideoElement>(null)
+
+  useEffect(() => {
+    if (videoRef.current) {
+      videoRef.current.muted = true
+      videoRef.current.play().catch(() => {})
+    }
+  }, [])
+
   return (
     <div className="relative h-[400px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#21152B] shadow-2xl">
       <motion.div
@@ -11,13 +21,14 @@ export default function AutomotiveCadViewport() {
         className="relative h-full w-full"
       >
         <video
-          src="/BYI%20home%20page.mp4"
+          ref={videoRef}
+          src="/home-precision.mp4"
           autoPlay
           loop
           muted
           playsInline
           preload="auto"
-          className="h-full w-full object-cover"
+          className="h-full w-full object-cover block"
         />
         {/* Subtle hover overlay for border glow effect */}
         <div className="absolute inset-0 border-2 border-transparent transition-colors duration-500 hover:border-acid-lime/30 rounded-2xl pointer-events-none" />
