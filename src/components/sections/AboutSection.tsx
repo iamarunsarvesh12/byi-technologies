@@ -1,6 +1,5 @@
 import { ArrowUpRight } from 'lucide-react'
 import { Link } from 'react-router-dom'
-import AboutBlueprint from '../visuals/AboutBlueprint'
 import BrandCTA from '../ui/BrandCTA'
 import Reveal from '../ui/Reveal'
 import SectionHeading from '../ui/SectionHeading'
@@ -95,8 +94,16 @@ export default function AboutSection() {
                 <span className="text-luminous-mint">Surface Study 01</span>
               </div>
 
-              <div className="relative mt-4 aspect-[7/5]">
-                <AboutBlueprint />
+              <div className="relative mt-4 aspect-[7/5] overflow-hidden rounded-xl">
+                <video
+                  src="/belt-driven-extruder-5s-loop.webm"
+                  autoPlay
+                  loop
+                  muted
+                  playsInline
+                  preload="auto"
+                  className="h-full w-full object-cover"
+                />
               </div>
 
               <div className="relative mt-4 flex flex-wrap items-center gap-2 border-t border-white/10 pt-4">
