@@ -74,8 +74,8 @@ export default function CapabilitiesSection() {
                   />
 
                   <div className="flex items-center justify-between gap-4">
-                    <span className="font-display text-xs font-bold tracking-[0.2em] text-porcelain/45">
-                      / {capability.index}
+                    <span className="font-num text-lg tabular-nums tracking-normal text-acid-lime/60">
+                      {capability.index}
                     </span>
                     <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition-colors duration-300 group-hover:border-acid-lime/40">
                       <CapabilityIcon name={capability.icon} className={`${accents[index]} transition-transform duration-300 group-hover:scale-110`} />
@@ -89,7 +89,7 @@ export default function CapabilitiesSection() {
                     />
                   </div>
 
-                  <h3 className="mt-6 font-display text-xl font-bold tracking-tight text-porcelain transition-colors duration-300 group-hover:text-acid-lime sm:text-2xl">
+                  <h3 className="mt-6 font-display text-xl font-bold tracking-tight text-porcelain transition-colors duration-300 group-hover:text-acid-lime sm:text-2xl lg:text-[clamp(1.25rem,1.5vw,1.5rem)]">
                     {capability.title}
                   </h3>
                   <p className="mt-3 text-sm leading-7 text-porcelain/65">
