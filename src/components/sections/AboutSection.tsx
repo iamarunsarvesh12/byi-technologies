@@ -113,7 +113,6 @@ export default function AboutSection() {
                     target.style.display = 'none';
                   }}
                 >
-                  <source src="/about-extruder-loop.mp4" type="video/mp4" />
                   <source src="/about-extruder-loop.webm" type="video/webm" />
                   <div className="text-xs text-porcelain/50">Video content unavailable</div>
                 </video>
