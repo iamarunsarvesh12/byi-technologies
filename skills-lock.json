@@ -7,6 +7,13 @@
       "source": "anurag-panda-dev/opencode-skills",
       "sourceType": "github"
     },
+    "agent-ui": {
+      "commit": "1cab7edf0c80983dd283d92400c15b892866cc87",
+      "computedHash": "d1cb1ac6579f4bbcc8fa2564fc9ef280dde6133b67da447cb161cab5662c5dfd",
+      "skillPath": "ui/agent-ui/SKILL.md",
+      "source": "inference-sh/skills",
+      "sourceType": "github"
+    },
     "animate": {
       "commit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
       "computedHash": "5aaabe90aed10d2d3b0863e55aa97771454848e14ec9b6963923332facb06f5f",
@@ -68,6 +75,13 @@
       "computedHash": "0c935c5466050f33881d3ee5fcd1a4f17d13372995d3c1171817066a770c8e72",
       "skillPath": "skills/break-ui/SKILL.md",
       "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
+    "chat-ui": {
+      "commit": "1cab7edf0c80983dd283d92400c15b892866cc87",
+      "computedHash": "31713210679be30ed0c049127f9fa2a722663f6525d213fae18a5b37dbd8b94c",
+      "skillPath": "ui/chat-ui/SKILL.md",
+      "source": "skills-shell/superpowers",
       "sourceType": "github"
     },
     "choreograph": {

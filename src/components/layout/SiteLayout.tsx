@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react'
 import TopNav from './TopNav'
 import Footer from './Footer'
+import AssistantWidget from '../ui/AssistantWidget'
 
 export default function SiteLayout({ children }: { children: ReactNode }) {
   return (
@@ -8,6 +9,7 @@ export default function SiteLayout({ children }: { children: ReactNode }) {
       <TopNav />
       {children}
       <Footer />
+      <AssistantWidget />
     </div>
   )
 }

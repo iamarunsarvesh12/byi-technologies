@@ -1,4 +1,4 @@
-import { lazy, Suspense, useState } from 'react'
+import { lazy, Suspense } from 'react'
 import { Route, Routes } from 'react-router-dom'
 import SiteLayout from './components/layout/SiteLayout'
 import AboutSection from './components/sections/AboutSection'
@@ -7,7 +7,6 @@ import EngineeringStrip from './components/sections/EngineeringStrip'
 import FinalCtaSection from './components/sections/FinalCtaSection'
 import Hero from './components/sections/Hero'
 import IndustriesSection from './components/sections/IndustriesSection'
-import IntroOverlay from './components/intro/IntroOverlay'
 import CareerGallery from './components/ui/CareerGallery'
 import LetsTalkModal from './components/ui/LetsTalkModal'
 
@@ -69,22 +68,9 @@ function RouteFallback() {
 }
 
 export default function App() {
-  const [showIntro, setShowIntro] = useState(() => {
-    const params = new URLSearchParams(window.location.search)
-    const introSeen = sessionStorage.getItem('byi_intro_seen')
-    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches
-
-    if ((params.get('intro') === '1' || !introSeen) && !prefersReducedMotion) {
-      sessionStorage.setItem('byi_intro_seen', 'true')
-      return true
-    }
-    return false
-  })
-
   return (
     <>
       <LetsTalkModal />
-      {showIntro && <IntroOverlay onComplete={() => setShowIntro(false)} />}
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/about" element={<Suspense fallback={<RouteFallback />}><AboutPage /></Suspense>} />
